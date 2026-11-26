@@ -199,11 +199,11 @@ App: http://localhost:5173
 
 **SR University, School of Computer Science and Artificial Intelligence (Capstone Project)**
 
-- Rishitha Gangidi
-- Dugyala Nithya
-- Akkati Akshaya
-- Gujjeti Manikanta
-- Thumati Vardhan
+- Rishitha Gangidi(2303A52149)
+- Dugyala Nithya(2303A52457)
+- Akkati Akshaya(2303A52416)
+- Gujjeti Manikanta(2303A52235)
+- Thumati Vardhan(2303A52384)
 
 **Guide:** Mr. Srikant Y, Assistant Professor
 
